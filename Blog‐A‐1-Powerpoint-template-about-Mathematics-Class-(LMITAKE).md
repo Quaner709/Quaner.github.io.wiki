@@ -1,4 +1,4 @@
-## Blog-A-1 Powerpoint template about Mathematics Class (**IMITAKE**) 
+## Blog-A-1 Powerpoint template about Mathematics Class (**LMITAKE**) 
 
 > tag. Powerpoint/Template/Mathmatics
 
