@@ -22,6 +22,7 @@ Picture A1.2 Detailed Content of the lesson
 <img width="1920" height="512" alt="屏幕截图 2025-10-18 162025 - 副本" src="https://github.com/user-attachments/assets/f84fc9a5-e384-4449-9a4c-4503447b008a" />
 Picture A1.3 The Exercises (with answer) of the lesson
 
+
 Though theses PPT structures, u can show the knowledge points and the exercises of the lesson to let your student learn the knowledge simply.
 
  ***WHERE U CAN USE?***
