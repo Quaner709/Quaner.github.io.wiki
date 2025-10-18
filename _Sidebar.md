@@ -1,4 +1,4 @@
-Web:https://quaner709.github.io/
+Web:https://quaner709.github.io/Quaner.github.io/
 
 Email:3936337931@qq.com
 Bilibili:Quaner06
