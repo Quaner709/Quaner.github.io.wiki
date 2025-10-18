@@ -13,7 +13,7 @@ Hello everyone , Here is my first blog in order to share the powerpoint template
 ***THE PHOTOS OF THE PROGRAMME***
  By the way . Let's  Have a Look of the programme ! If u like it, u can download the programme in the end of  this blog. *BE RELAX ITS FREE TO DOWNLOAD*
 
-<img width="960" height="1080" alt="屏幕截图 2025-10-18 162008" src="https://github.com/user-attachments/assets/1c8b7352-47ec-4d2c-a19a-15a329188470" />
+<img width="1920" height="4096" alt="屏幕截图 2025-10-18 162008" src="https://github.com/user-attachments/assets/1c8b7352-47ec-4d2c-a19a-15a329188470" />
 Picture A.1.1 Example of the titile
 
 <img width="1920" height="1080" alt="屏幕截图 2025-10-18 162015" src="https://github.com/user-attachments/assets/79f37376-9699-4bf6-9661-861144b4c135" />
