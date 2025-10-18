@@ -1,6 +1,7 @@
 ## Powerpoint template about Mathematics Class (COPY)
 tag. Powerpoint/Template/Mathmatics
-    
+Version.2025-10-18 ver.1
+
 Hello everyone , Here is my first blog in order to share the powerpoint template of my maths teacher .
    
 ***WHY I DO THIS ?***
