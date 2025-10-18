@@ -12,13 +12,14 @@ Hello everyone , Here is my first blog in order to share the powerpoint template
  
 ***THE PHOTOS OF THE PROGRAMME***
  By the way . Let's  Have a Look of the programme ! If u like it, u can download the programme in the end of  this blog. *BE RELAX ITS FREE TO DOWNLOAD*
-![main](/imgs/2025-10-18/RWigg9TxAO1EkpQZ.png)
+
+<img width="1920" height="1080" alt="屏幕截图 2025-10-18 162008" src="https://github.com/user-attachments/assets/1c8b7352-47ec-4d2c-a19a-15a329188470" />
 Picture A.1.1 Example of the titile
 
-![A1](/imgs/2025-10-18/RS8j9rgIFh70xAo9.png)
+<img width="1920" height="1080" alt="屏幕截图 2025-10-18 162015" src="https://github.com/user-attachments/assets/79f37376-9699-4bf6-9661-861144b4c135" />
 Picture A1.2 Detailed Content of the lesson
 
-![A2](/imgs/2025-10-18/RbYWlEk6Ggw8neLs.png)
+<img width="1920" height="1080" alt="屏幕截图 2025-10-18 162015" src="https://github.com/user-attachments/assets/34590745-98b3-45f8-8799-600e85db5f05" />
 Picture A1.3 The Exercises (with answer) of the lesson
 
 Though theses PPT structures, u can show the knowledge points and the exercises of the lesson to let your student learn the knowledge simply.
